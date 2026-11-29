@@ -1,0 +1,22 @@
+{
+  "source": "Needs from Jalen tracker",
+  "asOf": "2026-11-29T09:14:00-06:00",
+  "notes": "Last full Chief checklist was Nov 27 AM CT. Web Chief and Legal Review updated Paycheck Porch and AI Visibility Check this morning. Other Chief transcripts not rescanned since Nov 27. Fees are amounts the Chief named, not independently checked. No estimated dollars.",
+  "items": [
+    {"project": "Two Forks Studio / gateway-web-co", "urgency": "Blocking now", "text": "Outreach approval. 0 sent. Rec: first test batch of 10 drafted leads.", "note": "Legal Review Nov 27: real physical mailing address and final sender brand for CAN-SPAM before the hold lifts on 8 email drafts."},
+    {"project": "Two Forks Studio / gateway-web-co", "urgency": "Blocking now", "text": "Lock final Two Forks Studio domain, public footer email, and legal OK on the client agreement.", "note": "Rec: lock domain and footer email now; review the agreement before client #1."},
+    {"project": "Two Forks Studio / gateway-web-co", "urgency": "Can wait", "text": "Approve moving gateway-web-co's free Render Postgres (gateway-db) to a paid tier.", "note": "Hard date before Dec 25, 2026, plus a 14-day grace period. Rec: upgrade by Dec 20."},
+    {"project": "Two Forks Studio / gateway-web-co", "urgency": "Can wait", "text": "Add STRIPE_WEBHOOK_SECRET, RESEND_API_KEY, and EMAIL_FROM on gateway-web-co.", "note": "Stripe secret key already live. Rec: add just before the first outreach batch. Do not show secret values."},
+    {"project": "Two Forks Studio / gateway-web-co", "urgency": "Can wait", "text": "Copy existing Render CRON_SECRET (service two-forks-ai-check) into GitHub Actions secret CRON_SECRET on Patty2330/gateway-web-co.", "note": "Last scheduled monitor run Nov 28 failed (CRON_SECRET is not set). Next scheduled run: Mon Nov 30, 2026, 8:00 AM CT. Live site healthy."},
+    {"project": "Pinch / Clutch-Cart", "urgency": "Can wait", "text": "Approve Chrome Web Store $5 one-time and Firefox AMO $0 publishing.", "note": "Held by Jalen Nov 27 until he tests with colleagues. ExtensionPay ID pinchshop, $4.99 one-time Pro, already done."},
+    {"project": "Pinch / Clutch-Cart", "urgency": "Can wait", "text": "Approve Google Play $25 one-time plus the 12-tester / 14-day closed test.", "note": "Only after Milestone 2 sync PR #11 merges AND after colleague testing. Apple Developer $99/yr held (Android-first)."},
+    {"project": "Pinch / Clutch-Cart", "urgency": "Can wait", "text": "Engage a TN attorney and a TN CPA before live Pro payments or guided checkout.", "note": "No calendar deadline."},
+    {"project": "Paycheck Porch", "urgency": "Can wait", "text": "Launch decisions. Nothing is published. Launch still needs Jalen's own yes.", "note": "Publisher name is Jalen's choice (Web Chief and Legal Review recommendations conflict). Need a real contact path (do not invent one). Licensed TN CPA to confirm childcare FSA / Form 2441 math. Legal Review: not launch-ready."},
+    {"project": "Business Acquisition 2027", "urgency": "Can wait", "text": "Exact TSP loan balance, own-contribution split, and 12-month loan high.", "note": "Asked for before Jan 1, 2027."},
+    {"project": "Business Acquisition 2027", "urgency": "Can wait", "text": "Mom's cash contribution, or $0.", "note": "Asked for before spring 2027 SBA pre-qual / broker outreach."},
+    {"project": "Business Acquisition 2027", "urgency": "Can wait", "text": "Yes or no on Business Acquisition 2027 Dashboard auto-refresh routine (Mondays after Goal Coach and on the 1st after Deal Scout).", "note": "Rec: yes."},
+    {"project": "Business Acquisition 2027", "urgency": "Can wait", "text": "Broker / lender / seller outreach. No outside contact without Jalen's OK.", "note": "Rec: keep holding until spring 2027 unless he wants an early inquiry on the Tri-Cities TN safety-footwear dealer."},
+    {"project": "Trading Desk", "urgency": "Can wait", "text": "Late-December live-prep: pick a broker, set separate live risk capital that does not touch the down-payment base, decide whether to stay on TradingKit free tier.", "note": "Desk is paper/research only. Timing named: late Dec 2026. No live trading without Jalen's own OK."},
+    {"project": "Video Studio", "urgency": "Can wait", "text": "When to unpause video work, whether to post How Cotton Sheets Are Made v6, and whether to keep or pause Runway Pro $35/mo.", "note": "Work paused Nov 26. Rec: pause/cancel Runway if paused a month or more."}
+  ]
+}

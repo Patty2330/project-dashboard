@@ -1,0 +1,72 @@
+{
+  "source": "Library dashboards last refresh + Needs from Jalen + Legal Review. Do not invent newer status.",
+  "asOfWarning": "Project card facts below are as of the dates stated. Label them as such. Do not present them as live if as-of is older than the page timestamp.",
+  "projects": [
+    {
+      "name": "Two Forks Studio / Web Projects",
+      "owner": "Web Chief",
+      "status": "in progress",
+      "asOf": "2026-11-27T14:15:00-06:00",
+      "source": "Two Forks Studio \u2014 Web Projects Dashboard, refreshed 2:15 PM CST Nov 27; Legal Review Nov 27 and Nov 29; Needs from Jalen Nov 29 9:14 AM CT",
+      "summary": "Domains purchased; public sites were offline at last refresh. Pinch sync reported live at sync.pinchshop.com. Visibility Check still on the Nov 26 deploy at last check. Legal Review: RED for Two Forks and Pinch.",
+      "next": "Jalen: outreach approval and lock domain/footer email (blocking). Do not invent later deploy or PR status.",
+      "legal": "RED",
+      "link": "https://cursor.com/canvas/store-dfc08500-099a-41f8-8ae4-d0284af52de7/04f82637-29dd-49a1-b2c2-9177c7f8c4ef"
+    },
+    {
+      "name": "Pinch",
+      "owner": "Web Chief",
+      "status": "in progress",
+      "asOf": "2026-11-29T09:14:00-06:00",
+      "source": "Needs from Jalen Nov 29 9:14 AM CT; Legal Review Nov 27/29",
+      "summary": "Store publishing held until colleague testing. ExtensionPay ID pinchshop and $4.99 Pro setup reported done. Legal Review: RED / not store-ready. Google Play only after sync PR #11 merges and colleague testing.",
+      "next": "Colleague testing, then Jalen's store-fee decisions.",
+      "legal": "RED",
+      "link": "https://github.com/Patty2330/Clutch-Cart"
+    },
+    {
+      "name": "Paycheck Porch",
+      "owner": "Web Chief / Tax Calc",
+      "status": "in progress",
+      "asOf": "2026-11-29T09:14:00-06:00",
+      "source": "Legal Review Nov 29 (PR #1 at ebd750d); Needs from Jalen Nov 29 9:14 AM CT",
+      "summary": "Nothing published. Legal Review: RED, not launch-ready. Web Chief is fixing Form 2441 / Dependent Care FSA math, 2026 disclaimer, privacy and estimate wording. Publisher-name recommendations conflict; Jalen chooses.",
+      "next": "CPA on 2441 math, attorney on disclaimer, Jalen on publisher line and launch OK.",
+      "legal": "RED",
+      "link": "https://github.com/Patty2330/paycheck-porch"
+    },
+    {
+      "name": "Trading Desk",
+      "owner": "Trading Chief",
+      "status": "in progress",
+      "asOf": "2026-11-27T14:15:00-06:00",
+      "source": "Trading Desk Dashboard, refreshed 2:15 PM CST Nov 27",
+      "summary": "Paper/research only. 0 live strategies, no broker connected. Pipeline at last refresh: 16 graveyard, 1 backtested (S03 parked), 1 tuned (S16, defaults kept), 2 ideas (S18\u2013S19). Pair Hunter was blocked by a TradingKit outage. Legal Review: YELLOW; RED gates before any live trade.",
+      "next": "Late-December live-prep decisions are waiting on Jalen. Do not invent newer strategy stats.",
+      "legal": "YELLOW",
+      "link": "https://cursor.com/canvas/store-dfc08500-099a-41f8-8ae4-d0284af52de7/fc9e9cfd-2a23-400a-93af-7b5437d287f1"
+    },
+    {
+      "name": "Video Studio",
+      "owner": "Video Chief",
+      "status": "paused",
+      "asOf": "2026-11-27T14:15:00-06:00",
+      "source": "Video Studio Dashboard, refreshed 2:15 PM CST Nov 27; Needs from Jalen Nov 29",
+      "summary": "How Cotton Sheets Are Made v6 ready for Jalen. Work paused Nov 26. 0 posted. Weekly spend reported $0 of $50 cap at last refresh. Legal Review: YELLOW.",
+      "next": "Jalen decides whether to unpause, post v6, and keep or pause Runway Pro.",
+      "legal": "YELLOW",
+      "link": "https://cursor.com/canvas/store-dfc08500-099a-41f8-8ae4-d0284af52de7/23305d19-22b6-4c8d-88b1-7010b89f8a1a"
+    },
+    {
+      "name": "Business Acquisition 2027",
+      "owner": "Acquisition Chief",
+      "status": "planning",
+      "asOf": "2026-11-27T14:15:00-06:00",
+      "source": "Business Acquisition 2027 Dashboard, refreshed 2:15 PM CST Nov 27; Needs from Jalen Nov 29. Do NOT show account balances, TSP amounts, or SBA/mom-role legal notes on this page.",
+      "summary": "Pre-broker. Deal pipeline last sourced to Deal Scout's Nov 22 sweep (no newer deal figures). Legal Review: RED for any broker outreach, NDA, LOI, or signing; currently pre-broker.",
+      "next": "Waiting on Jalen for TSP/contribution details, mom contribution, dashboard auto-refresh yes/no, and any outreach OK.",
+      "legal": "RED",
+      "link": "https://cursor.com/canvas/store-dfc08500-099a-41f8-8ae4-d0284af52de7/cfdf4ecf-0370-4d88-9646-6101fffc46cf"
+    }
+  ]
+}
